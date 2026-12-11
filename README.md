@@ -8,7 +8,7 @@ Its unique feature is **Mosaic Guard**. Small details that look harmless on thei
 
 Everything runs on your device. Unpiece has no server, no account, no analytics.
 
-> **Status: v0.7.1 beta.** Website: [unpiece.org](https://unpiece.org). Published by [Snow Stag](https://snowstag.com), developed by Yasir Altaf Zargar.
+> **Status: v0.7.1 beta.** Website: [unpiece.org](https://unpiece.org). Published by [Snow Stag](https://github.com/snowstag) ([snowstag.com](https://snowstag.com)), developed by [Yasir Altaf Zargar](https://github.com/ubaidzargar). See [AUTHORS.md](AUTHORS.md).
 > The browser extension is in review on the Chrome Web Store and Firefox Add-ons (0.7.0 submitted, 0.7.1 next). The detection engine is on npm ([`@zargaryasir/unpiece`](https://www.npmjs.com/package/@zargaryasir/unpiece)) and PyPI ([`unpiece`](https://pypi.org/project/unpiece/)).
 > Also in this repository: Firefox and Safari builds, and a desktop guard and proxy. See [TESTING.md](TESTING.md) and [Roadmap](#roadmap).
 
