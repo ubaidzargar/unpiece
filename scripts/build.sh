@@ -6,7 +6,6 @@ mkdir -p extension/lib dist
 cp core/unpiece-core.js extension/lib/unpiece-core.js
 node scripts/export-rules.js
 cp rulepacks/rules.json desktop/rules.json
-mkdir -p android/app/src/main/assets && cp rulepacks/rules.json android/app/src/main/assets/rules.json
 node --test core/test/*.test.js
 python3 -m unittest discover -s desktop/tests
 rm -rf dist/chrome dist/firefox dist/safari
