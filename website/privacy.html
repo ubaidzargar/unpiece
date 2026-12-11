@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Unpiece</title>
+<meta name="description" content="Unpiece privacy policy. Unpiece collects no data. It has no server and runs on your device.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root{--bg:#0d1c24;--card:#162e3a;--line:#284654;--ink:#ecf2f4;--muted:#96afb8;--sea:#bfe3ee;--mag:#d6127e}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  a{color:var(--sea)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 60px}
+  nav{padding:18px 0 30px}
+  .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:800;font-size:22px}
+  .brand img{width:30px;height:30px}
+  h1{font-size:40px;line-height:1.1;margin:0 0 6px}
+  h2{font-size:24px;margin:38px 0 8px}
+  .date{color:var(--muted);margin:0 0 26px}
+  .box{background:var(--card);border-left:5px solid var(--mag);border-radius:14px;padding:18px 22px}
+  .box p{margin:0}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+  th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}
+  th{color:var(--sea)}
+  li{margin-bottom:6px}
+  footer{color:var(--muted);font-size:14px;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a class="brand" href="index.html"><img src="logo.svg" alt="">Unpiece</a></nav>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="date">Effective 6 December 2026. Applies to the Unpiece browser extension, Unpiece Keyboard for Android, Unpiece Guard and Unpiece Proxy for computers, and this website.</p>
+
+    <div class="box"><p><strong>In short:</strong> Unpiece collects no personal data. It has no server, no account and no analytics. It checks your text and files on your own device, and what little it keeps stays on your device.</p></div>
+
+    <h2>What Unpiece does with your data</h2>
+    <p>Unpiece reads what you type, paste or attach in AI chats so it can find private details, such as ID numbers, card numbers, phone numbers, email addresses and passwords. This check happens entirely on your device. The text and files are not sent to Unpiece or anyone else by Unpiece.</p>
+    <p>When you choose to protect a message or file, Unpiece replaces private details with labels like <code>[AADHAAR_1]</code>. The AI service then receives the labelled version, which you send yourself.</p>
+
+    <h2>What is stored, and where</h2>
+    <table>
+      <tr><th>App</th><th>What is kept</th><th>Where</th></tr>
+      <tr><td>Browser extension</td><td>Your settings; for Mosaic Guard, the <em>kinds</em> of detail each AI site has seen (for example "employer" or "city"), with dates and counts, never the details themselves; and, if you protect a message, the label and real value so replies can be shown correctly.</td><td>In your browser's own storage on your device. The Mosaic Guard record and the stored values are encrypted with AES-256-GCM. You can add a passphrase.</td></tr>
+      <tr><td>Unpiece Keyboard (Android)</td><td>The kinds of detail each AI app has seen. Hidden values are kept in memory only and forgotten when the keyboard closes.</td><td>On your phone. The app has no internet permission.</td></tr>
+      <tr><td>Unpiece Guard and Proxy (computer)</td><td>Hidden values, in memory only, while the program runs.</td><td>On your computer. Forgotten when the program stops.</td></tr>
+    </table>
+    <p>Some kinds of detail are never stored at all, not even encrypted: one-time passwords (OTPs), card security codes (CVV), card numbers, passwords and API keys.</p>
+
+    <h2>What is sent over the internet</h2>
+    <ul>
+      <li><strong>Browser extension and Android keyboard:</strong> nothing. They make no network requests. File and photo checks, including text recognition, run inside the extension.</li>
+      <li><strong>Unpiece Proxy:</strong> it forwards requests from your coding tools to the AI service you configured, after replacing private details with labels. Unpiece itself receives nothing.</li>
+      <li><strong>This website:</strong> it uses no cookies, analytics or outside fonts. Our web host may keep standard server logs (such as IP address and time of visit) for security.</li>
+    </ul>
+
+    <h2>AI services you use</h2>
+    <p>Unpiece works alongside services such as ChatGPT, Claude and Gemini but is not part of them. What you send to those services, including anything you choose to send without protection, is covered by their own privacy policies.</p>
+
+    <h2>Permissions, explained</h2>
+    <ul>
+      <li><strong>Storage</strong> (browser): to keep your settings and the encrypted records described above.</li>
+      <li><strong>Access to AI chat sites</strong> (browser): to check messages and files on those sites before they are sent, and to show real values in replies. Unpiece does not run on other sites.</li>
+      <li><strong>Keyboard</strong> (Android): Android shows a general warning that any keyboard may be able to collect what you type. Unpiece checks text on the phone only and cannot send it anywhere, because it has no internet permission.</li>
+    </ul>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Turn protection off at any time in the extension's menu.</li>
+      <li>Use "Forget my footprint" and "Forget" in the extension's menu to delete stored records.</li>
+      <li>Uninstalling Unpiece deletes everything it stored.</li>
+    </ul>
+
+    <h2>We do not sell or share data</h2>
+    <p>Unpiece does not sell, share or rent any data, does not show ads, and does not use data for any purpose other than protecting you on your own device. We do not have your data to begin with.</p>
+
+    <h2>Children</h2>
+    <p>Unpiece does not knowingly collect data from anyone, including children, because it collects no data.</p>
+
+    <h2>Open source</h2>
+    <p>Unpiece's code is public under the Apache-2.0 licence, so anyone can check that it works as described here.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, we will update this page and the date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:privacy@unpiece.org">privacy@unpiece.org</a></p>
+  </main>
+  <footer>© 2026 Unpiece · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unpiece</title>
+<style>
+  body{margin:0;width:360px;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0d1c24;color:#e6eef0}
+  header{padding:14px 16px 10px;border-bottom:1px solid #24414e}
+  h1{font-size:20px;margin:0}
+  .tag{color:#bfe3ee;font-size:12px}
+  section{padding:12px 16px;border-bottom:1px solid #24414e}
+  h2{font-size:13px;margin:0 0 8px;color:#e39a62;font-weight:700}
+  .site{background:#132a35;border:1px solid #24414e;border-radius:10px;padding:10px;margin-bottom:8px}
+  .site b{display:block}
+  .meter{height:8px;background:#24414e;border-radius:99px;margin:6px 0;overflow:hidden}
+  .meter i{display:block;height:100%;background:#bfe3ee;border-radius:99px}
+  .meter i.hot{background:#ff5fb1}
+  .chips span{display:inline-block;background:#bfe3ee;color:#0d1c24;border-radius:99px;padding:1px 8px;margin:2px 4px 2px 0;font-size:12px}
+  .empty{color:#a3b6bd}
+  ol{margin:0;padding-left:18px;color:#a3b6bd;font-size:12px}
+  label{display:flex;justify-content:space-between;align-items:center;padding:4px 0}
+  button{font:600 13px system-ui,sans-serif;border-radius:99px;padding:7px 12px;border:2px solid #ff5fb1;background:transparent;color:#ff5fb1;cursor:pointer}
+  button:focus-visible,input:focus-visible{outline:2px solid #bfe3ee;outline-offset:2px}
+  .note{font-size:12px;color:#a3b6bd;margin:8px 0 0}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px}
+  input[type=password]{flex:1;min-width:0;font:14px system-ui;padding:7px 10px;border-radius:8px;border:1px solid #24414e;background:#132a35;color:#e6eef0}
+  .vrow{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid #24414e}
+  button.small{padding:4px 10px;font-size:12px}
+  .msg{font-size:12px;color:#ff5fb1;min-height:16px;margin-top:4px}
+  .foot{font-size:11px;color:#a3b6bd;padding:10px 16px 14px}
+</style>
+</head>
+<body>
+<header><h1>Unpiece</h1><div class="tag">Stops AI from piecing you together</div></header>
+<section id="access" hidden><h2>Allow Unpiece on AI sites</h2>
+  <p class="note" style="margin-top:0">This browser asks you to allow sites by hand. Unpiece can't protect you until you do.</p>
+  <div class="row"><button id="grant">Allow on AI chat sites</button></div>
+</section>
+<section><h2>What each AI could piece together</h2><div id="sites"><p class="empty">Loading…</p></div></section>
+<section><h2>Hidden values you can see again</h2>
+  <div id="vault"><p class="empty">Loading…</p></div>
+  <p class="note">Never kept, not even locked: CVV, OTP, PIN, passwords, API keys, card numbers.</p>
+</section>
+<section><h2>Passphrase lock (optional)</h2>
+  <div id="pass"></div>
+</section>
+<section><h2>Recent activity</h2><ol id="events"></ol></section>
+<section><h2>What to catch</h2><div id="cats"></div>
+  <p class="empty" id="catsnote" hidden>Some kinds are switched off. Unpiece will not catch them.</p></section>
+<section>
+  <label>Protection on <input type="checkbox" id="enabled"></label>
+  <label>Show real values in replies <input type="checkbox" id="restore"></label>
+  <label>Highlight while typing <input type="checkbox" id="highlight"></label>
+  <div style="margin-top:8px"><button id="clear">Forget my footprint</button></div>
+</section>
+<div class="foot">Stored encrypted on this device only. Unpiece has no server and makes no network requests.</div>
+<script src="lib/unpiece-core.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

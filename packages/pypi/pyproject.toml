@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unpiece"
+version = "0.1.2"
+description = "Find private details in text before it goes to an AI model, swap them for labels, and put the real values back in the answer. Runs locally, no network."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "Snow Stag", email = "hello@unpiece.org" }]
+maintainers = [{ name = "Yasir Altaf Zargar" }]
+keywords = ["privacy", "pii", "redaction", "llm", "ai", "dlp", "gdpr", "aadhaar"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+  "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://unpiece.org"
+Company = "https://snowstag.com"
+
+[tool.setuptools.package-data]
+unpiece = ["rules.json"]

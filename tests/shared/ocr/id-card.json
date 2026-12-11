@@ -1,0 +1,93 @@
+{
+ "note": "Words read by OCR from a made-up sample document, with positions. Used to test the phone cleaner.",
+ "words": [
+  {
+   "text": "Identity",
+   "left": 64,
+   "top": 88,
+   "right": 228,
+   "bottom": 130,
+   "line": 0
+  },
+  {
+   "text": "card",
+   "left": 245,
+   "top": 88,
+   "right": 335,
+   "bottom": 121,
+   "line": 0
+  },
+  {
+   "text": "(test)",
+   "left": 357,
+   "top": 88,
+   "right": 468,
+   "bottom": 127,
+   "line": 0
+  },
+  {
+   "text": "Aadhaar",
+   "left": 61,
+   "top": 208,
+   "right": 245,
+   "bottom": 241,
+   "line": 1
+  },
+  {
+   "text": "No:",
+   "left": 263,
+   "top": 209,
+   "right": 329,
+   "bottom": 241,
+   "line": 1
+  },
+  {
+   "text": "7341",
+   "left": 352,
+   "top": 208,
+   "right": 456,
+   "bottom": 241,
+   "line": 1
+  },
+  {
+   "text": "8259",
+   "left": 477,
+   "top": 208,
+   "right": 583,
+   "bottom": 241,
+   "line": 1
+  },
+  {
+   "text": "0643",
+   "left": 603,
+   "top": 208,
+   "right": 708,
+   "bottom": 241,
+   "line": 1
+  },
+  {
+   "text": "Address:",
+   "left": 61,
+   "top": 328,
+   "right": 245,
+   "bottom": 361,
+   "line": 2
+  },
+  {
+   "text": "Sample",
+   "left": 267,
+   "top": 328,
+   "right": 427,
+   "bottom": 370,
+   "line": 2
+  },
+  {
+   "text": "Town",
+   "left": 443,
+   "top": 329,
+   "right": 549,
+   "bottom": 361,
+   "line": 2
+  }
+ ]
+}

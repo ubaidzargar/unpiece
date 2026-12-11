@@ -1,0 +1,341 @@
+{
+ "note": "Words read by OCR from a made-up sample document, with positions. Used to test the phone cleaner.",
+ "words": [
+  {
+   "text": "GOVERNMENT",
+   "left": 52,
+   "top": 37,
+   "right": 294,
+   "bottom": 62,
+   "line": 0
+  },
+  {
+   "text": "OF",
+   "left": 306,
+   "top": 37,
+   "right": 349,
+   "bottom": 62,
+   "line": 0
+  },
+  {
+   "text": "SAMPLE",
+   "left": 363,
+   "top": 37,
+   "right": 495,
+   "bottom": 62,
+   "line": 0
+  },
+  {
+   "text": "STATE",
+   "left": 510,
+   "top": 37,
+   "right": 608,
+   "bottom": 62,
+   "line": 0
+  },
+  {
+   "text": "OFFICE",
+   "left": 52,
+   "top": 99,
+   "right": 169,
+   "bottom": 124,
+   "line": 1
+  },
+  {
+   "text": "OF",
+   "left": 184,
+   "top": 99,
+   "right": 227,
+   "bottom": 124,
+   "line": 1
+  },
+  {
+   "text": "THE",
+   "left": 239,
+   "top": 99,
+   "right": 304,
+   "bottom": 124,
+   "line": 1
+  },
+  {
+   "text": "TEHSILDAR",
+   "left": 318,
+   "top": 99,
+   "right": 507,
+   "bottom": 124,
+   "line": 1
+  },
+  {
+   "text": "CASTE",
+   "left": 52,
+   "top": 161,
+   "right": 158,
+   "bottom": 186,
+   "line": 2
+  },
+  {
+   "text": "CERTIFICATE",
+   "left": 174,
+   "top": 161,
+   "right": 383,
+   "bottom": 186,
+   "line": 2
+  },
+  {
+   "text": "Certificate",
+   "left": 52,
+   "top": 222,
+   "right": 225,
+   "bottom": 248,
+   "line": 3
+  },
+  {
+   "text": "No.:",
+   "left": 240,
+   "top": 223,
+   "right": 302,
+   "bottom": 248,
+   "line": 3
+  },
+  {
+   "text": "S5/2024/00871",
+   "left": 318,
+   "top": 223,
+   "right": 574,
+   "bottom": 251,
+   "line": 3
+  },
+  {
+   "text": "This",
+   "left": 50,
+   "top": 284,
+   "right": 118,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "is",
+   "left": 133,
+   "top": 284,
+   "right": 156,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "to",
+   "left": 169,
+   "top": 286,
+   "right": 201,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "certify",
+   "left": 215,
+   "top": 284,
+   "right": 320,
+   "bottom": 317,
+   "line": 4
+  },
+  {
+   "text": "that",
+   "left": 333,
+   "top": 284,
+   "right": 401,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "Shri",
+   "left": 414,
+   "top": 284,
+   "right": 475,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "Arif",
+   "left": 489,
+   "top": 284,
+   "right": 549,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "Ahmad",
+   "left": 559,
+   "top": 284,
+   "right": 676,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "Bhat",
+   "left": 693,
+   "top": 284,
+   "right": 768,
+   "bottom": 310,
+   "line": 4
+  },
+  {
+   "text": "S/o",
+   "left": 52,
+   "top": 347,
+   "right": 102,
+   "bottom": 375,
+   "line": 5
+  },
+  {
+   "text": "Ghulam",
+   "left": 117,
+   "top": 346,
+   "right": 244,
+   "bottom": 372,
+   "line": 5
+  },
+  {
+   "text": "Nabi",
+   "left": 261,
+   "top": 346,
+   "right": 332,
+   "bottom": 372,
+   "line": 5
+  },
+  {
+   "text": "Bhat",
+   "left": 349,
+   "top": 346,
+   "right": 425,
+   "bottom": 372,
+   "line": 5
+  },
+  {
+   "text": "Address:",
+   "left": 50,
+   "top": 408,
+   "right": 193,
+   "bottom": 434,
+   "line": 6
+  },
+  {
+   "text": "Ward",
+   "left": 209,
+   "top": 408,
+   "right": 292,
+   "bottom": 434,
+   "line": 6
+  },
+  {
+   "text": "4,",
+   "left": 308,
+   "top": 409,
+   "right": 335,
+   "bottom": 438,
+   "line": 6
+  },
+  {
+   "text": "Sample",
+   "left": 351,
+   "top": 408,
+   "right": 475,
+   "bottom": 441,
+   "line": 6
+  },
+  {
+   "text": "Town",
+   "left": 487,
+   "top": 409,
+   "right": 570,
+   "bottom": 434,
+   "line": 6
+  },
+  {
+   "text": "Caste:",
+   "left": 52,
+   "top": 471,
+   "right": 155,
+   "bottom": 496,
+   "line": 7
+  },
+  {
+   "text": "Gujjar",
+   "left": 171,
+   "top": 470,
+   "right": 270,
+   "bottom": 503,
+   "line": 7
+  },
+  {
+   "text": "Category:",
+   "left": 52,
+   "top": 533,
+   "right": 211,
+   "bottom": 565,
+   "line": 8
+  },
+  {
+   "text": "ST",
+   "left": 227,
+   "top": 533,
+   "right": 268,
+   "bottom": 558,
+   "line": 8
+  },
+  {
+   "text": "Date",
+   "left": 53,
+   "top": 595,
+   "right": 129,
+   "bottom": 620,
+   "line": 9
+  },
+  {
+   "text": "of",
+   "left": 144,
+   "top": 594,
+   "right": 176,
+   "bottom": 620,
+   "line": 9
+  },
+  {
+   "text": "issue:",
+   "left": 189,
+   "top": 594,
+   "right": 281,
+   "bottom": 620,
+   "line": 9
+  },
+  {
+   "text": "12/03/2024",
+   "left": 299,
+   "top": 595,
+   "right": 490,
+   "bottom": 623,
+   "line": 9
+  },
+  {
+   "text": "Signature",
+   "left": 52,
+   "top": 656,
+   "right": 212,
+   "bottom": 689,
+   "line": 10
+  },
+  {
+   "text": "and",
+   "left": 227,
+   "top": 656,
+   "right": 286,
+   "bottom": 682,
+   "line": 10
+  },
+  {
+   "text": "Seal",
+   "left": 302,
+   "top": 656,
+   "right": 369,
+   "bottom": 682,
+   "line": 10
+  }
+ ]
+}

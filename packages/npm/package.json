@@ -1,0 +1,38 @@
+{
+  "name": "@zargaryasir/unpiece",
+  "version": "0.1.2",
+  "description": "Find private details in text before it goes to an AI model, swap them for labels, and put the real values back in the answer. Runs locally, no network.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "privacy",
+    "pii",
+    "redaction",
+    "llm",
+    "ai",
+    "chatgpt",
+    "data-protection",
+    "dlp",
+    "aadhaar",
+    "gdpr"
+  ],
+  "homepage": "https://unpiece.org",
+  "license": "Apache-2.0",
+  "author": "Snow Stag (https://snowstag.com)",
+  "contributors": [
+    "Yasir Altaf Zargar"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "sideEffects": false
+}

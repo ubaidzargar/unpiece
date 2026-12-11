@@ -1,0 +1,12 @@
+const assert = require('assert');
+const { detect, redact, restore, version } = require('./index.js');
+const t = 'My Aadhaar is 2345 6789 0124, my password is Kashmir@2024';
+const s = redact(t, detect(t));
+assert.ok(!s.text.includes('2345 6789 0124') && !s.text.includes('Kashmir@2024'), s.text);
+assert.strictEqual(restore(s.text, s.map), t);
+assert.strictEqual(detect('Lunch at 1 pm with the team').length, 0);
+const c = redact('password: Kashmir@2024, thanks', detect('password: Kashmir@2024, thanks'));
+assert.strictEqual(c.text, 'password: [PASSWORD_1], thanks');
+const q = require('./index.js').analyze("I'm a 34 year old doctor, born on 12/03/1991", { footprint: { categories: { employer: true, location: true } } });
+assert.ok(q.mosaic.crosses, JSON.stringify(q.mosaic));
+console.log('unpiece', version, 'ok');

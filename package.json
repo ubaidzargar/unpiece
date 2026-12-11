@@ -1,0 +1,34 @@
+{
+  "name": "unpiece",
+  "version": "0.6.2",
+  "description": "On-device privacy layer for AI chats: detect, redact, restore, and Mosaic Guard against gradual profiling.",
+  "main": "core/unpiece-core.js",
+  "files": [
+    "core/unpiece-core.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test core/test/*.test.js",
+    "build": "./scripts/build.sh"
+  },
+  "keywords": [
+    "privacy",
+    "pii",
+    "redaction",
+    "chatgpt",
+    "llm",
+    "aadhaar",
+    "browser-extension"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "tesseract.js": "^5.1.1"
+  }
+}

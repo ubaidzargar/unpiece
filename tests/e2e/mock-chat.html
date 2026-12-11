@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Mock AI chat</title>
+<style>body{font:16px system-ui;margin:20px}#log div{padding:6px;border-bottom:1px solid #ddd}#prompt-textarea{border:1px solid #999;min-height:40px;padding:8px;margin:10px 0}</style>
+</head><body>
+<!-- A stand-in for an AI chat page, used only by the automated tests. -->
+<main><div id="log"></div></main>
+<div id="prompt-textarea" contenteditable="true"></div>
+<button data-testid="send-button" aria-label="Send prompt" id="send">Send</button>
+<script>
+  const box = document.getElementById('prompt-textarea');
+  const log = document.getElementById('log');
+  window.sent = [];
+  function send() {
+    const t = box.innerText.trim();
+    if (!t) return;
+    window.sent.push(t);
+    const me = document.createElement('div'); me.className = 'user'; setTimeout(() => me.setAttribute('data-message-author-role', 'user'), 1500); me.textContent = 'You: ' + t; log.appendChild(me);
+    box.innerHTML = '';
+    // Fake AI reply that streams in word by word and reuses any labels it was given.
+    const labels = t.match(/\[[A-Z_]+_\d+\]/g) || [];
+    const words = ('AI: Sure. ' + (labels.length ? 'Enter ' + labels.join(' and ') + ' in field 3.' : 'Here is some help.')).split(' ');
+    const ai = document.createElement('div'); ai.className = 'ai'; log.appendChild(ai);
+    let i = 0; const tick = setInterval(() => { ai.textContent += (i ? ' ' : '') + words[i++]; if (i >= words.length) clearInterval(tick); }, 30);
+  }
+  box.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
+  document.getElementById('send').addEventListener('click', send);
+</script>
+</body></html>

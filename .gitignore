@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+__pycache__/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+packages/pypi/dist/
+packages/pypi/build/
+*.egg-info/
+*.tgz

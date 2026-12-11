@@ -1,0 +1,1344 @@
+{
+ "note": "Shared test cases. Every platform (browser core, desktop, Android) must pass these. All data is made up.",
+ "detect": [
+  {
+   "text": "My Aadhaar is 7341 8259 0643, please help.",
+   "types": [
+    "aadhaar"
+   ]
+  },
+  {
+   "text": "Order no. 7341 8259 0642 has shipped",
+   "types": []
+  },
+  {
+   "text": "my aadhar number is 1234 5678 9078",
+   "types": [
+    "aadhaar"
+   ]
+  },
+  {
+   "text": "My PAN is ABCPE1234F, is it valid for tax filing?",
+   "types": [
+    "pan"
+   ]
+  },
+  {
+   "text": "My card is 4111 1111 1111 1111 and cvv is 245",
+   "types": [
+    "card",
+    "cvv"
+   ]
+  },
+  {
+   "text": "my otp is 482913",
+   "types": [
+    "otp"
+   ]
+  },
+  {
+   "text": "account number is 012345678901",
+   "types": [
+    "bank_account"
+   ]
+  },
+  {
+   "text": "My name is Aisha Khan, call me on 98765 43210 or mail aisha.k@example.com",
+   "types": [
+    "name",
+    "phone",
+    "email"
+   ]
+  },
+  {
+   "text": "my personal details are date of birth is 23/12/1999",
+   "types": [
+    "dob"
+   ]
+  },
+  {
+   "text": "call +44 20 7946 0958 tomorrow",
+   "types": [
+    "phone"
+   ]
+  },
+  {
+   "text": "SSN 123-45-6789",
+   "types": [
+    "ssn"
+   ]
+  },
+  {
+   "text": "key sk-abcdefghijklmnopqrstuvwx1234",
+   "types": [
+    "apikey"
+   ]
+  },
+  {
+   "text": "password: Hunter2025!",
+   "types": [
+    "password"
+   ]
+  },
+  {
+   "text": "IBAN GB82 WEST 1234 5698 7654 32",
+   "types": [
+    "iban"
+   ]
+  },
+  {
+   "text": "We sold 1250 units for Rs 45,000 in 2025 across 12 districts.",
+   "types": []
+  },
+  {
+   "text": "this is great",
+   "types": []
+  },
+  {
+   "text": "my aadhar numbr is 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ]
+  },
+  {
+   "text": "adhar card no. 2314-1234-4567",
+   "types": [
+    "aadhaar"
+   ]
+  },
+  {
+   "text": "Adhaar of my father: 231412344567",
+   "types": [
+    "aadhaar"
+   ]
+  },
+  {
+   "text": "आधार 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ]
+  },
+  {
+   "text": "Invoice 2314 1234 4567 is paid",
+   "types": []
+  },
+  {
+   "text": "2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "maybe"
+   ]
+  },
+  {
+   "text": "Radar reading 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "maybe"
+   ]
+  },
+  {
+   "text": "Order no. 7341 8259 0642 has shipped",
+   "types": []
+  },
+  {
+   "text": "my credit crd 4111 1111 1111 1112",
+   "types": [
+    "card"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "4111 2222 3333 4444",
+   "types": [
+    "card"
+   ],
+   "levels": [
+    "maybe"
+   ]
+  },
+  {
+   "text": "my pan is abcpe1234f",
+   "types": [
+    "pan"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "pasword is hunter2",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "my gmail passwrd: Sunny@99",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "pin code is 192124",
+   "types": []
+  },
+  {
+   "text": "passport number K1234567",
+   "types": [
+    "passport"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "order id 55667788",
+   "types": []
+  },
+  {
+   "text": "my acount number 123456789012",
+   "types": [
+    "bank_account"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "the year 2024 was good",
+   "types": []
+  },
+  {
+   "text": "My Aadhaar is 7341 8259 0643",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "mypan abcpe1234f",
+   "types": [
+    "pan"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "myaadhar 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "I visited the company office 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "maybe"
+   ]
+  },
+  {
+   "text": "aadharcard 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "trip to japan 2314 1234 4567",
+   "types": [
+    "aadhaar"
+   ],
+   "levels": [
+    "maybe"
+   ]
+  },
+  {
+   "text": "my password for my netbanking is 3214567890",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "and my pan card is abepz31794",
+   "types": [
+    "pan"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "my gmail pasword for work is Sunny@99",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "the password policy is strict",
+   "types": []
+  },
+  {
+   "text": "my upi pin for phonepe is 4821",
+   "types": [
+    "otp"
+   ]
+  },
+  {
+   "text": "I love pancakes 2024 recipes",
+   "types": []
+  },
+  {
+   "text": "My NI number is AB 12 34 56 C",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "my SIN is 046 454 286",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "CPF: 529.982.247-25",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "meu cpf 52998224725",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "DNI 12345678Z",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "NIE X1234567L",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "codice fiscale RSSMRA85T10A562S",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "BSN 111222333",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "NIR 1 85 05 78 006 084 91",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "身份证 11010519491231002X",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "NRIC S1234567D",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "ID 8001015009087",
+   "types": [
+    "national_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "my tfn is 123 456 782",
+   "types": [
+    "tax_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "EIN 12-3456789",
+   "types": [
+    "tax_id"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "routing number 011000015",
+   "types": [
+    "bank_routing"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "my ssn is 123456789",
+   "types": [
+    "ssn"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "my passport number is K1234567",
+   "types": [
+    "passport"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "numéro de passeport 12AB34567",
+   "types": [
+    "passport"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "send to 0x52908400098527886E0F7030069857D2E4169EE7",
+   "types": [
+    "crypto_address"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
+   "types": [
+    "crypto_address"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "my seed is abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about thanks",
+   "types": [
+    "seed_phrase"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "1. legal 2. winner 3. thank 4. year 5. wave 6. sausage 7. worth 8. useful 9. legal 10. winner 11. thank 12. yellow",
+   "types": [
+    "seed_phrase"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U",
+   "types": [
+    "token"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAA\n-----END OPENSSH PRIVATE KEY-----",
+   "types": [
+    "private_key"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "postgres://admin:S3cret!pass@db.example.com:5432/app",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "DEBUG=true\nGITHUB_TOKEN=ghx_abcdef123456\nPORT=8080",
+   "types": [
+    "secret"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "STRIPE_SECRET_KEY=sk_live_51H8abcdefghijklmnop",
+   "types": [
+    "apikey"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "mi contraseña es Hola1234",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "mein Passwort ist Geheim99",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "mot de passe: Soleil2024",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "пароль: qwerty12",
+   "types": [
+    "password"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "call (415) 555-0132",
+   "types": [
+    "phone"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "my mobile is 07700 900123",
+   "types": [
+    "phone"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "card expiry 08/27",
+   "types": [
+    "card_expiry"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "my server ip is 203.0.113.42",
+   "types": [
+    "ip_address"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "I was diagnosed with diabetes last year",
+   "types": [
+    "health"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "mi número de cuenta es 0049 1500 0512 3456 7892",
+   "types": [
+    "bank_account"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "The meeting is at 10:30 on 12/03/2026 in room 204.",
+   "types": []
+  },
+  {
+   "text": "We sold 1,250 units for $45,000 in 2025, up 12% from 2024.",
+   "types": []
+  },
+  {
+   "text": "Update to version 2.14.3 or 10.0.19045 before Friday.",
+   "types": []
+  },
+  {
+   "text": "Order no. 4111 2222 3333 4444 has shipped via tracking 1Z999AA10123456784.",
+   "types": []
+  },
+  {
+   "text": "Invoice 2314 1234 4567 is paid.",
+   "types": []
+  },
+  {
+   "text": "Call the front desk on extension 4521.",
+   "types": []
+  },
+  {
+   "text": "The recipe needs 250 g flour, 2 eggs and 1/2 cup milk.",
+   "types": []
+  },
+  {
+   "text": "Flight AI 101 departs at 0645 from gate 12B.",
+   "types": []
+  },
+  {
+   "text": "I have a question about my homework.",
+   "types": []
+  },
+  {
+   "text": "My password manager is great, I recommend it.",
+   "types": []
+  },
+  {
+   "text": "The password policy is strict.",
+   "types": []
+  },
+  {
+   "text": "Please reset my password tomorrow.",
+   "types": []
+  },
+  {
+   "text": "Cancer research has improved survival rates since 1990.",
+   "types": []
+  },
+  {
+   "text": "La reunión es a las 15:00 del 3 de mayo.",
+   "types": []
+  },
+  {
+   "text": "Der Preis beträgt 1.299,00 EUR inklusive MwSt.",
+   "types": []
+  },
+  {
+   "text": "Le train part à 18h45 du quai 3.",
+   "types": []
+  },
+  {
+   "text": "I bought a new pan and some pancakes for the party.",
+   "types": []
+  },
+  {
+   "text": "Our team grew from 12 to 48 people in 2023.",
+   "types": []
+  },
+  {
+   "text": "The abandoned castle is above the river, about an hour away.",
+   "types": []
+  },
+  {
+   "text": "Score was 3-1, attendance 52,341.",
+   "types": []
+  },
+  {
+   "text": "ISBN 978-3-16-148410-0 is the book's code.",
+   "types": []
+  },
+  {
+   "text": "GOVERNMENT OF JAMMU AND KASHMIR\nOFFICE OF THE TEHSILDAR\nCASTE CERTIFICATE\nCertificate No.: JK/ANT/2024/00871\nThis is to certify that Shri Arif Ahmad Bhat\nS/o Ghulam Nabi Bhat R/O Village Sample Town, District Sample\nbelongs to the Gujjar community which is recognised as Scheduled Tribe.\nCategory: ST\nDate of issue: 12/03/2024      Signature and Seal",
+   "types": [
+    "id_number",
+    "name",
+    "name",
+    "address",
+    "sensitive_attr",
+    "sensitive_attr"
+   ]
+  },
+  {
+   "text": "Name: Maria Garcia Lopez\nFecha de nacimiento: 14/02/1988\nDomicilio: Calle Mayor 5, Madrid",
+   "types": [
+    "name",
+    "dob",
+    "address"
+   ]
+  },
+  {
+   "text": "Surname: SMITH\nGiven names: JOHN PAUL\nNationality: BRITISH",
+   "types": [
+    "name",
+    "name"
+   ]
+  },
+  {
+   "text": "Religion: Hindu",
+   "types": [
+    "sensitive_attr"
+   ]
+  },
+  {
+   "text": "What is the file name: report.pdf?",
+   "types": []
+  },
+  {
+   "text": "Rename the class name: UserService",
+   "types": []
+  },
+  {
+   "text": "Category: books and stationery",
+   "types": []
+  },
+  {
+   "text": "Scheduled Castes have reservation under Article 15",
+   "types": []
+  },
+  {
+   "text": "Our community of practice meets weekly",
+   "types": []
+  },
+  {
+   "text": "This is to certify that Shri/Smt/Km ARIF AHMAD BHAT S/D/o Shri GHULAM NABI\nBHAT R/o WARD 4 SAMPLE TOWN is a member of",
+   "types": [
+    "name",
+    "name",
+    "address"
+   ]
+  },
+  {
+   "text": "Falling under the category :-\nOTHER BACKWARD CLASS (FOR SAMPLE STATE) - SUNAR / SWARANKAR /\nGOLDSMITH",
+   "types": [
+    "sensitive_attr"
+   ]
+  },
+  {
+   "text": "No.: JK-REV-SEB/2024/35860\nDate : 03/07/2024",
+   "types": [
+    "id_number"
+   ]
+  },
+  {
+   "text": "No: 5 people came",
+   "types": []
+  },
+  {
+   "text": "S/o Ghulam Nabi Bhat\nThis certificate shall remain valid",
+   "types": [
+    "name"
+   ]
+  },
+  {
+   "text": "ELECTRONIC RESERVATION SLIP (ERS)\nPNR: 2300800975   Train No./Name: 12446 / SAMPLE EXPRESS\nPassenger Details\n1  ARIF AHMAD BHAT  35  M  CNF/B2/45/LOWER\n2  SAMPLE PERSON  32  F  CNF/B2/46/MIDDLE\nTotal Fare: Rs 2,450.00",
+   "types": [
+    "booking_ref",
+    "name",
+    "name"
+   ]
+  },
+  {
+   "text": "Booking reference: X7K9P2 for passenger SMITH/JOHN MR",
+   "types": [
+    "booking_ref",
+    "name"
+   ]
+  },
+  {
+   "text": "My PNR is 4521367890, will it confirm?",
+   "types": [
+    "booking_ref"
+   ]
+  },
+  {
+   "text": "Train 12446 leaves at 21:15 from platform 3",
+   "types": []
+  },
+  {
+   "text": "1 cup sugar 2 eggs 3 tbsp butter",
+   "types": []
+  },
+  {
+   "text": "Aisha Khan said the report is late",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "I met Aisha yesterday at the office",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "maybe"
+   ]
+  },
+  {
+   "text": "my friend grace needs help",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Dr. Mehta prescribed this",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "My name is Imran Qureshi and I need a CV",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "Regards,\nFatima",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Claude, can you summarise this?",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Grace period ends in May",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Will you check this?",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Jordan is a country in the Middle East",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Please email john.smith@example.com",
+   "types": [
+    "email"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "Hi Kevin, the invoice is attached",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Mohammad Ali Jinnah founded Pakistan",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "The Grand Canyon trip was fun",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Apple released a new iPhone",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Thanks, Sara",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Meeting with Ramesh Kumar tomorrow",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Happy Birthday Rose!",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Ask Mark about the Monday report",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Elon Musk bought Twitter in 2022.",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Shri Bhat attended",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "St. Mary's School is closed",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "my brother Imran lives in Dubai",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Our client Priya Sharma signed",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "I'm Ahmed",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "I am Grace",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "dear sana, see attached",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Contact @aisha_k on X",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "https://example.com/aisha",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Translate this paragraph into French please.",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "The IBAN is below",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Mr Smith called",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Ms. O'Brien replied",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "José García vive en Madrid",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "Ask Zoë about it",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Ghulam Nabi Bhat, R/o Sample Town",
+   "types": [
+    "name",
+    "address"
+   ],
+   "levels": [
+    "likely",
+    "high"
+   ]
+  },
+  {
+   "text": "Write a poem about autumn in Kashmir.",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Victoria Station is busy",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "my colleague Jordan Lee",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "likely"
+   ]
+  },
+  {
+   "text": "My name is aisha",
+   "types": [
+    "name"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "Can you help me write a cover letter for a marketing job?",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Grace and mercy are central to many faiths.",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Is May a good month to visit Ladakh?",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Hope you are doing well.",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "The Lord of the Rings is my favourite book.",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "my username is aisha.k92 please reset",
+   "types": [
+    "username"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "Login ID: QURESHI_I1 and password later",
+   "types": [
+    "username"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "Here is the doc https://docs.google.com/document/d/1AbCdEfGh/edit?usp=sharing.",
+   "types": [
+    "private_link"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "Join https://zoom.us/j/9876543210?pwd=abcDEF123 now",
+   "types": [
+    "private_link"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "reset link https://example.com/reset?token=8f7d6s5a4d3f2g1h",
+   "types": [
+    "private_link"
+   ],
+   "levels": [
+    "high"
+   ]
+  },
+  {
+   "text": "see https://en.wikipedia.org/wiki/Kashmir for history",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "Read https://github.com/user/repo/issues?page=2",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "The user name field is required",
+   "types": [],
+   "levels": []
+  },
+  {
+   "text": "meet.google.com link: https://meet.google.com/abc-defg-hij",
+   "types": [
+    "private_link"
+   ],
+   "levels": [
+    "high"
+   ]
+  }
+ ],
+ "quasi": [
+  {
+   "text": "I work at City Bank. I live in Pune. My daughter studies at St. Mary's School.",
+   "categories": [
+    "employer",
+    "location",
+    "child_school"
+   ]
+  },
+  {
+   "text": "I was born in March, what is my zodiac sign?",
+   "categories": [
+    "birth"
+   ]
+  },
+  {
+   "text": "I was born on 12/03/1991.",
+   "categories": [
+    "birth"
+   ]
+  },
+  {
+   "text": "I am living in Pune with my family",
+   "categories": [
+    "location"
+   ]
+  },
+  {
+   "text": "a 34 year old female doctor needs advice",
+   "categories": [
+    "age",
+    "job_title"
+   ]
+  },
+  {
+   "text": "Kothrud, Pune 411038",
+   "categories": [
+    "postcode"
+   ]
+  },
+  {
+   "text": "my pincode is 411038",
+   "categories": [
+    "postcode"
+   ]
+  },
+  {
+   "text": "Order 123456 shipped today",
+   "categories": []
+  },
+  {
+   "text": "living in fear of exams",
+   "categories": []
+  },
+  {
+   "text": "I live in a rented flat",
+   "categories": []
+  }
+ ],
+ "redact": [
+  {
+   "text": "I'm Aisha, Aadhaar 7341 8259 0643, email aisha.k@example.com, again 7341 8259 0643",
+   "safe": "I'm [NAME_1], Aadhaar [AADHAAR_1], email [EMAIL_1], again [AADHAAR_1]"
+  },
+  {
+   "text": "My password: Kashmir@2024, email me later",
+   "safe": "My password: [PASSWORD_1], email me later"
+  },
+  {
+   "text": "my password is Snow#Stag99; thanks",
+   "safe": "my password is [PASSWORD_1]; thanks"
+  }
+ ],
+ "restore": [
+  {
+   "reply": "Use [AADHAAR 1] here",
+   "map": {
+    "[AADHAAR_1]": "7341 8259 0643"
+   },
+   "out": "Use 7341 8259 0643 here"
+  },
+  {
+   "reply": "Use Aadhaar_1 here",
+   "map": {
+    "[AADHAAR_1]": "7341 8259 0643"
+   },
+   "out": "Use 7341 8259 0643 here"
+  }
+ ],
+ "mosaic": [
+  {
+   "known": [
+    "employer",
+    "location",
+    "birth"
+   ],
+   "text": "My daughter studies at St. Mary's School.",
+   "before": 0.6,
+   "after": 0.95,
+   "crosses": true,
+   "generalised": "My daughter studies at a local school."
+  },
+  {
+   "known": [],
+   "text": "I live in Pune, what should I visit?",
+   "before": 0,
+   "after": 0.2,
+   "crosses": false
+  }
+ ]
+}
