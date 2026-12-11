@@ -9,7 +9,7 @@ Its unique feature is **Mosaic Guard**. Small details that look harmless on thei
 Everything runs on your device. Unpiece has no server, no account, no analytics.
 
 > **Status: v0.7.1 beta.** Website: [unpiece.org](https://unpiece.org). Published by [Snow Stag](https://github.com/snowstag) ([snowstag.com](https://snowstag.com)), developed by [Yasir Altaf Zargar](https://github.com/ubaidzargar). See [AUTHORS.md](AUTHORS.md).
-> The browser extension is in review on the Chrome Web Store and Firefox Add-ons (0.7.0 submitted, 0.7.1 next). The detection engine is on npm ([`@zargaryasir/unpiece`](https://www.npmjs.com/package/@zargaryasir/unpiece)) and PyPI ([`unpiece`](https://pypi.org/project/unpiece/)).
+> **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/unpiece-%E2%80%94-stop-ai-piecing/mpbcbmahpecfhipfkkmelfndaimjldfn) (also Edge and Brave) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/unpiece-stop-ai-piecing/). The stores have 0.7.0; 0.7.1 is in review. The detection engine is on npm ([`@zargaryasir/unpiece`](https://www.npmjs.com/package/@zargaryasir/unpiece)) and PyPI ([`unpiece`](https://pypi.org/project/unpiece/)).
 > Also in this repository: Firefox and Safari builds, and a desktop guard and proxy. See [TESTING.md](TESTING.md) and [Roadmap](#roadmap).
 
 ## What's in this repository
@@ -23,7 +23,12 @@ Everything runs on your device. Unpiece has no server, no account, no analytics.
 | `rulepacks/rules.json` | The rules, generated from `core/`. The desktop tools and the Python package load this, so every platform finds the same things | All |
 | `tests/shared/cases.json` | Test cases every platform must pass | All |
 
-## Try it in Chrome (2 minutes)
+## Install
+
+- **Chrome, Edge, Brave:** [Unpiece on the Chrome Web Store](https://chromewebstore.google.com/detail/unpiece-%E2%80%94-stop-ai-piecing/mpbcbmahpecfhipfkkmelfndaimjldfn)
+- **Firefox (desktop and Android):** [Unpiece on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/unpiece-stop-ai-piecing/)
+
+## Build it yourself (2 minutes)
 
 1. Download or clone this repository.
 2. Run `./scripts/build.sh` (runs all tests and builds `dist/chrome` and `dist/firefox`). Needs Node 18+ and Python 3.

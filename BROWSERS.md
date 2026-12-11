@@ -16,7 +16,7 @@ Open `about:debugging`, click **This Firefox**, then **Load Temporary Add-on…*
 Click the Unpiece icon. If it shows **Allow on AI chat sites**, click it and say yes.
 
 ## Firefox (Android)
-Needs Firefox Nightly and the desktop `web-ext` tool over USB. For normal users this works once Unpiece is on addons.mozilla.org.
+Needs Firefox Nightly and the desktop `web-ext` tool over USB. For normal users: install [Unpiece from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/unpiece-stop-ai-piecing/) in Firefox for Android.
 
 ## Safari (Mac, iPhone, iPad)
 Needs Xcode on your Mac. Run `./scripts/make-safari.sh`, open the project it makes in Xcode, and press Run.
