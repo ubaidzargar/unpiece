@@ -34,5 +34,13 @@
   "engines": {
     "node": ">=16"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ubaidzargar/unpiece.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/ubaidzargar/unpiece/issues"
+  }
 }

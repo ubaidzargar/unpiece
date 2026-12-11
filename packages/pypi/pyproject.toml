@@ -23,6 +23,8 @@ classifiers = [
 [project.urls]
 Homepage = "https://unpiece.org"
 Company = "https://snowstag.com"
+Source = "https://github.com/ubaidzargar/unpiece"
+Issues = "https://github.com/ubaidzargar/unpiece/issues"
 
 [tool.setuptools.package-data]
 unpiece = ["rules.json"]
