@@ -10,7 +10,7 @@ Everything runs on your device. Unpiece has no server, no account, no analytics.
 
 > **Status: v0.7.1 beta.** Website: [unpiece.org](https://unpiece.org). Published by [Snow Stag](https://snowstag.com), developed by Yasir Altaf Zargar.
 > The browser extension is in review on the Chrome Web Store and Firefox Add-ons (0.7.0 submitted, 0.7.1 next). The detection engine is on npm ([`@zargaryasir/unpiece`](https://www.npmjs.com/package/@zargaryasir/unpiece)) and PyPI ([`unpiece`](https://pypi.org/project/unpiece/)).
-> Also in this repository: Firefox and Safari builds, a desktop guard and proxy, and an Android keyboard. See [TESTING.md](TESTING.md) and [Roadmap](#roadmap).
+> Also in this repository: Firefox and Safari builds, and a desktop guard and proxy. See [TESTING.md](TESTING.md) and [Roadmap](#roadmap).
 
 ## What's in this repository
 
@@ -20,8 +20,7 @@ Everything runs on your device. Unpiece has no server, no account, no analytics.
 | `packages/` | The same engine packaged for npm and PyPI | Node, Python |
 | `extension/` | Browser extension | Chrome, Edge, Brave, Firefox, Safari |
 | `desktop/` | Unpiece Guard (clipboard guard for desktop AI apps) and Unpiece Proxy (for coding agents like OpenCode and Claude Code). Python, no installs | Mac (Windows experimental) |
-| `android/` | Unpiece Keyboard (Kotlin) | Android |
-| `rulepacks/rules.json` | The rules, generated from `core/`. Desktop and Android load this, so every platform finds the same things | All |
+| `rulepacks/rules.json` | The rules, generated from `core/`. The desktop tools and the Python package load this, so every platform finds the same things | All |
 | `tests/shared/cases.json` | Test cases every platform must pass | All |
 
 ## Try it in Chrome (2 minutes)
@@ -89,7 +88,6 @@ It has no dependencies and works in browsers and Node.
 ./scripts/build.sh                       # core (210 checks) + desktop tests, then builds
 python3 tests/e2e/test_extension.py      # 50 end-to-end checks in real Chrome (needs Playwright)
 python3 tests/e2e/test_files.py          # 43 file checks: Word, Excel, PDF, photos, OCR read-back
-cd android && ./gradlew test             # Android detector against the shared cases
 ```
 
 The end-to-end test loads the real extension into Chrome and drives a mock chat page: sensitive messages are held, protected text is sent, replies are restored, Mosaic Guard fires, values survive a reload, CVV is never stored, the passphrase lock works, and everything on disk is encrypted. Testing on your own devices: [TESTING.md](TESTING.md).
@@ -102,7 +100,7 @@ Unpiece has **no server**. Nothing you type, and nothing Unpiece stores, is sent
 
 - [x] Live test on ChatGPT (Chrome)
 - [x] Locked vault per site, optional passphrase, never-keep list (v0.2)
-- [x] Desktop guard for AI apps (Mac), Android keyboard (v0.2)
+- [x] Desktop guard for AI apps (Mac) (v0.2)
 - [ ] Verify site adapters on the live Claude, Gemini, DeepSeek, Copilot, Perplexity, Mistral and Grok
 - [ ] Sync the Mosaic Guard tally between your own devices: QR code, or your own Google Drive/iCloud (never our server)
 - [ ] Argon2id for the passphrase (v0.2 uses PBKDF2-SHA256, 600,000 rounds)

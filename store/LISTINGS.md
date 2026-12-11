@@ -81,36 +81,3 @@ Upload: `dist/unpiece-firefox.zip`. The manifest already declares "no data colle
 >
 > All other code is unminified and written for this add-on. To test: open chatgpt.com, type "My Aadhaar is 7341 8259 0643" (a made-up number that passes the checksum) and press Enter. A panel appears; "Protect & send" replaces the number with [AADHAAR_1].
 
----
-
-## Google Play (Unpiece Keyboard)
-
-Package name: `org.unpiece.keyboard`
-
-**App name** (30 max): Unpiece Keyboard: AI privacy
-**Short description** (80 max): A keyboard that hides your private details before you send them to AI apps.
-
-**Full description:**
-
-> Unpiece Keyboard looks like the keyboard you know, and quietly checks what you type in AI chat apps.
->
-> When you type an ID number, card number, phone number, email or password, a strip at the top warns you. One tap on Protect swaps each detail for a label like [AADHAAR_1] before you send, so the AI never sees the real value.
->
-> It understands what the data is, not just how you spell it: "adhar", "aadhar" and "aadhaar" all count.
->
-> Mosaic Guard notices when small details (your workplace, city, birth month, child's school) would add up to identify you, and suggests vaguer wording.
->
-> PRIVATE BY DESIGN
-> • No internet permission. The keyboard cannot send anything anywhere.
-> • No account, no ads, no analytics.
-> • Hidden values are kept in memory only.
->
-> Android shows a standard warning for every keyboard app. Unpiece checks text on your phone only.
->
-> Unpiece is in beta.
-
-**Category:** Tools
-**Data safety form:** No data collected. No data shared. (The app has no internet permission.)
-**Ads:** No. **Target audience:** 18+ (or 13+ if you prefer; do not choose children).
-
-**Before production:** run a closed test with at least 12 testers opted in for 14 days in a row (rule for new personal developer accounts). Testers must join through the Play testing link.

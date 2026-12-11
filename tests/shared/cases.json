@@ -1,5 +1,5 @@
 {
- "note": "Shared test cases. Every platform (browser core, desktop, Android) must pass these. All data is made up.",
+ "note": "Shared test cases. Every platform (browser core, desktop) must pass these. All data is made up.",
  "detect": [
   {
    "text": "My Aadhaar is 7341 8259 0643, please help.",

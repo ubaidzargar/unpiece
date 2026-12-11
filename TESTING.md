@@ -81,36 +81,6 @@ Follow `desktop/CODING-AGENTS.md`: start the proxy, add the `baseURL` lines, res
 
 ---
 
-## 3. Android phone
-
-1. Build and install from Android Studio (see `android/README.md`).
-2. Open **Unpiece Keyboard**, turn it on, pick it as your keyboard.
-3. Open the ChatGPT app. The bar above the keys says "Unpiece is guarding this chat".
-4. Type line A (or part of it: `my aadhaar is 7341 8259 0643`). The bar turns pink: "Found: Aadhaar number. Tap Protect before sending."
-5. Tap **Protect**. The text box now says `my aadhaar is [AADHAAR_1]`. Send it.
-6. Type line C. No warning.
-7. Send D, E, F one by one, then type G. The bar shows "This would complete your profile". Tap **Make vaguer**: "St. Mary's School" becomes "a local school".
-8. Open WhatsApp or Notes: the bar says "Unpiece is off here" (unless you turned on "Guard every app").
-9. Select line A in Notes, then choose **Check with Unpiece** from the menu. You get a safe version.
-
-
----
-
-## 3b. Photos and files on Android
-
-Make a **made-up** test card: write `Name: Test Person`, `Aadhaar No: 7341 8259 0643` and `Caste: Sample` on paper and photograph it. Do not use a real family document.
-
-First, in the Unpiece app, tap **Allow Unpiece to clean photos you attach**.
-
-1. **📎 on the keyboard:** in Claude or ChatGPT, tap the message box, then **📎 File** on the Unpiece strip. Pick the photo. Expected: a screen lists Name, Aadhaar number and Caste; **Use clean copy** puts the covered picture into your message (or opens the app's share screen if the chat box does not take files from keyboards).
-2. **Files button:** attach → **Files** → **☰** → **Unpiece** → **Photos (cleaned when attached)** → pick the photo. Expected: the attached picture has black boxes (no screen in between).
-3. **Share:** Gallery → Share → **Clean with Unpiece** → **Share clean copy** → tap **Claude** (the AI app you tapped last time is shown first).
-4. **First chats:** open ChatGPT or Claude with the Unpiece keyboard. The bar should say "Sending a photo or file? Tap 📎 File here" (first 3 times only).
-5. A photo with a QR code: the QR code is covered.
-6. A normal photo (food, a street): attached unchanged.
-
----
-
 ## What to send back
 
 For each device, one line: **works / partly / broken**, and a screen recording of anything broken.

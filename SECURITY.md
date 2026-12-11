@@ -33,10 +33,6 @@ Being honest about limits matters more for a privacy tool than anything else.
 
 Reads and writes the clipboard with the Mac's own `pbpaste`/`pbcopy` and asks with system dialogs. Values are kept in memory only and forgotten when the guard stops. It sees only copied text, not typing in other apps.
 
-## Android keyboard
-
-No internet permission. Values are kept in memory only. The Mosaic Guard tally (kinds of detail, never the words) is in the app's private storage. Password fields are never analysed.
-
 ## Network
 
 The extension makes no network requests. It requests only the `storage` permission and runs only on the AI chat sites listed in `manifest.json`.

@@ -51,4 +51,4 @@ r.mosaic.crosses    // true: this message makes you identifiable
 
 Keep the footprint yourself, per AI service, and add `r.mosaic.newCategories` to it after each message you send. Lower-level: `assessMosaic(footprint, quasi, findings, threshold = 0.8)` takes those three pieces separately. `generalise(text, quasi)` makes details vaguer instead of hiding them ("St. Mary's" → "a local school").
 
-Part of [Unpiece](https://unpiece.org), the open-source AI privacy tool (browser extension, Android keyboard). Built by [Snow Stag](https://snowstag.com). Apache-2.0.
+Part of [Unpiece](https://unpiece.org), the open-source AI privacy tool (browser extension). Built by [Snow Stag](https://snowstag.com). Apache-2.0.
