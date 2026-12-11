@@ -1,6 +1,6 @@
 {
   "name": "unpiece",
-  "version": "0.6.2",
+  "version": "0.7.1",
   "description": "On-device privacy layer for AI chats: detect, redact, restore, and Mosaic Guard against gradual profiling.",
   "main": "core/unpiece-core.js",
   "files": [

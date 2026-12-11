@@ -2,19 +2,22 @@
 
 **Stops AI from piecing you together.**
 
-Unpiece is a free, open-source privacy layer for AI chats. It catches private details (Aadhaar, PAN, card numbers, passwords, phone numbers…) *before* you send them to ChatGPT, Claude, Gemini, DeepSeek and others, and swaps them for labels like `[AADHAAR_1]`. When the AI replies, your real values are put back on your screen only.
+Unpiece is a free, open-source privacy layer for AI chats. It catches private details (ID numbers, card numbers, passwords, names, private links, phone numbers…) *before* you send them to ChatGPT, Claude, Gemini, DeepSeek and others, in files and photos too, and swaps them for labels like `[AADHAAR_1]`. When the AI replies, your real values are put back on your screen only.
 
 Its unique feature is **Mosaic Guard**. Small details that look harmless on their own (where you work, your city, your birth month, your child's school) can add up to identify you, because AI services keep every chat. Unpiece keeps a private, encrypted tally of which *kinds* of detail each AI has already seen, and warns you before you send the piece that completes the puzzle. It also offers vaguer wording ("a local school") so you still get a useful answer.
 
 Everything runs on your device. Unpiece has no server, no account, no analytics.
 
-> **Status: v0.4.0 beta.** Website: [unpiece.org](https://unpiece.org). Typing protection tested live on ChatGPT (Chrome). Also included: file and photo checks, Firefox and Safari builds, a desktop guard and proxy, and an Android keyboard. See [TESTING.md](TESTING.md) and [Roadmap](#roadmap).
+> **Status: v0.7.1 beta.** Website: [unpiece.org](https://unpiece.org). Published by [Snow Stag](https://snowstag.com), developed by Yasir Altaf Zargar.
+> The browser extension is in review on the Chrome Web Store and Firefox Add-ons (0.7.0 submitted, 0.7.1 next). The detection engine is on npm ([`@zargaryasir/unpiece`](https://www.npmjs.com/package/@zargaryasir/unpiece)) and PyPI ([`unpiece`](https://pypi.org/project/unpiece/)).
+> Also in this repository: Firefox and Safari builds, a desktop guard and proxy, and an Android keyboard. See [TESTING.md](TESTING.md) and [Roadmap](#roadmap).
 
 ## What's in this repository
 
 | Folder | What it is | Platforms |
 |---|---|---|
 | `core/` | The detection library (JavaScript), used by the browser extension | Browser, Node |
+| `packages/` | The same engine packaged for npm and PyPI | Node, Python |
 | `extension/` | Browser extension | Chrome, Edge, Brave, Firefox, Safari |
 | `desktop/` | Unpiece Guard (clipboard guard for desktop AI apps) and Unpiece Proxy (for coding agents like OpenCode and Claude Code). Python, no installs | Mac (Windows experimental) |
 | `android/` | Unpiece Keyboard (Kotlin) | Android |
@@ -50,11 +53,18 @@ Your screen ◀── Restore real values ◀── Reply with [LABELS] ◀─�
 
 ## Detects today
 
-Aadhaar (with Verhoeff checksum) · PAN · payment cards (Luhn) · IBAN (mod-97) · US SSN · API keys (OpenAI, AWS, GitHub, Slack, Google) · passwords written as `password: …` · email · Indian mobile and international phone numbers · dates of birth.
+- **ID numbers** from many countries, checked with their check digits where they have one: Aadhaar (Verhoeff), PAN, US SSN, UK National Insurance, Canada SIN, Brazil CPF, Spain DNI/NIE, Italy codice fiscale, Netherlands BSN, France NIR, China ID, Singapore NRIC, South Africa ID, Australia TFN, passports and more.
+- **Money:** payment cards (Luhn), card expiry, CVV, IBAN (mod-97), bank accounts and routing numbers, crypto addresses and recovery words.
+- **Secrets:** passwords (in many languages), one-time codes, API keys and tokens, private keys, `.env` lines.
+- **Contact:** email, phone numbers, IP addresses, street addresses.
+- **Names:** in forms ("Name:", "Father's name", "certify that Shri …") and in ordinary sentences: full names, names after a title ("Dr. Mehta") or a cue ("my friend …", "Regards, …"). Uses about 13,000 first names, so rare names and non-Latin scripts can be missed.
+- **Usernames and private links:** shared Google Docs/Drive, Dropbox, OneDrive, Zoom, Meet and Teams links, and links carrying a key or token.
+- **Health, caste and religion** terms, and **official documents** (certificates, ID cards, tickets) in uploads.
+- **Files and photos:** Word, Excel, PowerPoint, PDF and images (read with OCR on the device). The clean copy keeps its format; names, numbers, addresses and QR codes are covered.
 
-Mosaic Guard categories: employer · home town or city · birthday or birth month · child's school · job title · hospital or clinic.
+Each kind can be switched off in the extension's popup ("What to catch").
 
-Names and street addresses need a small on-device language model; that is on the roadmap.
+Mosaic Guard categories: employer · home town or city · birthday · age · job title · child's school · hospital or clinic · PIN or postal code.
 
 ## Use the core library in your own app
 
@@ -76,8 +86,9 @@ It has no dependencies and works in browsers and Node.
 ## Tests
 
 ```bash
-./scripts/build.sh                       # core (39 checks) + desktop (10 tests), then builds
-python3 tests/e2e/test_extension.py      # 27 end-to-end checks in real Chrome (needs Playwright)
+./scripts/build.sh                       # core (210 checks) + desktop tests, then builds
+python3 tests/e2e/test_extension.py      # 50 end-to-end checks in real Chrome (needs Playwright)
+python3 tests/e2e/test_files.py          # 43 file checks: Word, Excel, PDF, photos, OCR read-back
 cd android && ./gradlew test             # Android detector against the shared cases
 ```
 
@@ -95,10 +106,15 @@ Unpiece has **no server**. Nothing you type, and nothing Unpiece stores, is sent
 - [ ] Verify site adapters on the live Claude, Gemini, DeepSeek, Copilot, Perplexity, Mistral and Grok
 - [ ] Sync the Mosaic Guard tally between your own devices: QR code, or your own Google Drive/iCloud (never our server)
 - [ ] Argon2id for the passphrase (v0.2 uses PBKDF2-SHA256, 600,000 rounds)
-- [ ] On-device name and address detection (small NER model via ONNX Runtime Web)
+- [x] Names in ordinary sentences (name list and cues, v0.7.1)
+- [ ] Optional small on-device model for rarer names and non-Latin scripts
 - [ ] Rule packs as separate JSON files per country, contributed by the community
-- [ ] File and image upload warnings
+- [x] File and photo checks with clean copies (v0.5–0.6)
+- [x] Highlights while typing, usernames and private links, "What to catch" switches (v0.7.1)
+- [ ] Your own words (client names, case numbers), fix mistakes on the spot, right-click "Hide with Unpiece"
+- [ ] Put real values back into files the AI returns, and into copied answers
 - [ ] Free web tool: check an exported ChatGPT history for your Mosaic score, entirely in the browser
+- [x] Detection engine on npm and PyPI
 - [ ] Developer middleware: `protect(new OpenAI(...))`
 - [ ] iPhone keyboard
 - [ ] Translations of the interface
