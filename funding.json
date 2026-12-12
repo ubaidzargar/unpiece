@@ -1,0 +1,61 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.schema.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "organisation",
+    "role": "owner",
+    "name": "Snow Stag Private Limited",
+    "email": "snowstagco@gmail.com",
+    "description": "Snow Stag is a small software company in Kashmir, India. It publishes Unpiece, a free and open-source privacy tool built by developer Yasir Altaf Zargar after seeing members of rural self-help groups paste their ID numbers, bank details and documents into AI chats.",
+    "webpageUrl": {
+      "url": "https://github.com/ubaidzargar/unpiece"
+    }
+  },
+  "projects": [
+    {
+      "guid": "unpiece",
+      "name": "Unpiece",
+      "description": "Unpiece is a browser extension for Chrome, Edge, Brave and Firefox that finds private details (ID numbers like Aadhaar, PAN and SSN, card and bank numbers, passwords, names, phone numbers and private links) before a message or file is sent to an AI chat. It swaps them for labels, so the AI still answers, and puts the real values back on the user's screen only. Its Mosaic Guard warns when harmless-looking details add up to identify someone. Everything runs on the user's device: no server, no account, no tracking. It also cleans PDFs and photos on the device. The detection engine is published on npm and PyPI for other tools to use.",
+      "webpageUrl": {
+        "url": "https://github.com/ubaidzargar/unpiece"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/ubaidzargar/unpiece"
+      },
+      "licenses": ["spdx:Apache-2.0"],
+      "tags": ["privacy", "security", "browser-extension", "ai", "data-protection", "pii", "redaction", "human-rights", "journalism", "india"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-transfer",
+        "type": "bank",
+        "description": "Bank transfer to Snow Stag Private Limited (India). Details shared on request."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "development-2027",
+        "status": "active",
+        "name": "Unpiece development, 2027",
+        "description": "One year of development: an on-device AI model that finds names and places in English, Urdu and Hindi; rule packs for more countries; restoring real values in files the AI returns; Edge and Safari releases; and an independent security review.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["bank-transfer"]
+      },
+      {
+        "guid": "any-amount",
+        "status": "active",
+        "name": "Support of any amount",
+        "description": "Any amount helps keep Unpiece free and maintained.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": ["bank-transfer"]
+      }
+    ],
+    "history": []
+  }
+}
